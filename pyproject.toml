@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bioseq-qc-toolkit"
+version = "0.1.0"
+description = "Modular Python CLI and library for FASTA/FASTQ sequence quality control, Phred trimming, adapter clipping, and IUPAC motif scanning."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Zhangyanfa1" }]
+keywords = ["bioinformatics", "fastq", "fasta", "quality-control", "motif-scanning", "cli"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Zhangyanfa1/bioseq-qc-toolkit"
+Issues = "https://github.com/Zhangyanfa1/bioseq-qc-toolkit/issues"
+
+[project.scripts]
+bioseq-qc = "bioseq_qc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

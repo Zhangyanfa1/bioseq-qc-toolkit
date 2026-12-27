@@ -1,0 +1,35 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.11", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Run unit tests
+        env:
+          PYTHONPATH: src
+        run: python -m unittest discover -s tests -v
+
+      - name: Smoke test CLI
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m bioseq_qc.cli validate examples/sample_reads.fastq
+          python -m bioseq_qc.cli stats examples/sample_reads.fastq --json
+          python -m bioseq_qc.cli motif examples/sample_targets.fasta --pattern GAATTC --both-strands --json
