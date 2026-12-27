@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Modular Python CLI and library for FASTA/FASTQ sequence quality control, Phred trimming, adapter clipping, and IUPAC motif scanning."
 readme = "README.md"
 license = { file = "LICENSE" }
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 authors = [{ name = "Zhangyanfa1" }]
 keywords = ["bioinformatics", "fastq", "fasta", "quality-control", "motif-scanning", "cli"]
 classifiers = [
@@ -16,7 +16,6 @@ classifiers = [
     "Intended Audience :: Science/Research",
     "License :: OSI Approved :: MIT License",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.9",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",

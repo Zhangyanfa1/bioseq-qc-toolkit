@@ -7,7 +7,7 @@
 - [x] Read-level filtering (`too_short`, `high_n_content`, `low_quality`) with per-reason counts
 - [x] IUPAC nucleotide motif scanning (overlapping hits, both strands) and GC sliding window
 - [x] CLI subcommands (`validate`, `stats`, `filter`, `motif`) with JSON and Markdown reports
-- [x] Unit & CLI integration tests and GitHub Actions CI matrix (Python 3.9 / 3.11 / 3.12)
+- [x] Unit & CLI integration tests and GitHub Actions CI matrix (Python 3.10 / 3.11 / 3.12)
 
 ## v0.2.0 (Planned)
 - [ ] Single-pass constant-memory streaming mode for `stats` and `filter` on multi-GB `.fastq.gz` inputs

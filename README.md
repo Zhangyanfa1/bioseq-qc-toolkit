@@ -1,7 +1,7 @@
 # bioseq-qc-toolkit
 
 [![CI](https://github.com/Zhangyanfa1/bioseq-qc-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Zhangyanfa1/bioseq-qc-toolkit/actions/workflows/ci.yml)
-![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)
 ![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)
 
 A modular, zero-dependency Python CLI and library for **FASTA/FASTQ sequence quality control**, **Phred+33 end trimming**, **3' adapter clipping**, **IUPAC motif scanning**, and reproducible **JSON/Markdown QC reporting**.
@@ -23,7 +23,7 @@ Many sequencing preprocessing pipelines require heavy native toolchains just to 
 
 ## Installation
 
-Requires Python 3.9+ (no third-party runtime dependencies).
+Requires Python 3.10+ (no third-party runtime dependencies).
 
 ```bash
 git clone https://github.com/Zhangyanfa1/bioseq-qc-toolkit.git
